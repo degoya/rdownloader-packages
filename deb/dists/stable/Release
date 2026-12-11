@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 11 Dec 2026 21:43:45 +0000
+Description: rDownloader packages
+Label: rDownloader
+Origin: rDownloader
+Suite: stable
+MD5Sum:
+ 02905ec5e97573f9a3610292f9f52784             1756 main/binary-amd64/Packages
+ e121bd8addb1a462a54a739439001faf              813 main/binary-amd64/Packages.gz
+ 664595892985d94a1a426854ed500966             1756 main/binary-arm64/Packages
+ 5103ed438469b930c23ea3ea0dfc6a99              811 main/binary-arm64/Packages.gz
+SHA1:
+ 62a34a8ff240fa8849513084fcf52e55e2f0dfb0             1756 main/binary-amd64/Packages
+ 1392f64c9a90c5c35cc09aa497ed2dcd6deac3db              813 main/binary-amd64/Packages.gz
+ fde09b8f3d13a10b9da2b6b4486ec5c0d1b9dd66             1756 main/binary-arm64/Packages
+ 2aff7e38b7a3c183d668f1e4f825e928a990922b              811 main/binary-arm64/Packages.gz
+SHA256:
+ 52630a0d5f557b5b08a9ea84ec968015df648807e815244df208bcdaf5f25aae             1756 main/binary-amd64/Packages
+ b22dc79a3b1c76783562adab3b36cbe28ffc00812419b81c5b1907f8ac1e6023              813 main/binary-amd64/Packages.gz
+ 6cbcf9d5b86a314a94cc075f8225a935ce429e2992f1ddb6a8a3117295bce8ea             1756 main/binary-arm64/Packages
+ 5b3f7e0718e2510cda2ba44b5c7b811d8d11cff57b5d30654f9b4af78b10784e              811 main/binary-arm64/Packages.gz
+SHA512:
+ 9e4e4d93bee3dbcba96b11bc821dfc4dc40396115f372124d13ee02ff0e452e7a7922889a743cbff1925032dc3972ac4c08268efb795ef0569c8430e6166883d             1756 main/binary-amd64/Packages
+ 339ebe5ff7b3edb7a10645a3660fece9b9c790909668ae338ccec6a9a4364001d1468c181b5b1aa92dd6f674bc35156cd6ec9ed369c4008bb25082cb67c77fb0              813 main/binary-amd64/Packages.gz
+ 167fff9b8829a3c97a904a18ba6187b644d54f4b81e545ae5cecdc2609ff677e2c7d4794f58528201ef78becc96618c78c9eb6f436b8fd90978f18ae4388ab44             1756 main/binary-arm64/Packages
+ 70ba71e961b290df430fc1ec1e66b5ca904fe453377e837ebab9a8e83d67c016ae7516aa08a6179943a71388a9f1da786ab8d51b7df6615d927d731372f7fdff              811 main/binary-arm64/Packages.gz
