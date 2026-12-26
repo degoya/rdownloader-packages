@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 26 Dec 2026 00:14:25 +0000
+Description: rDownloader packages
+Label: rDownloader
+Origin: rDownloader
+Suite: stable
+MD5Sum:
+ 33b6aa54c070c4c94a945df838bda00e             1756 main/binary-amd64/Packages
+ dbe7d19675af0165f928e20bd0231bf2              815 main/binary-amd64/Packages.gz
+ 8178a33598a93a8791b59f9aa5608c73             1756 main/binary-arm64/Packages
+ a253312aca4de1dc574afb045e2a4542              814 main/binary-arm64/Packages.gz
+SHA1:
+ 649909264382c65c2285c756f7fd4fa21ef378cf             1756 main/binary-amd64/Packages
+ 41ec5eb9e0857d56140d46521f1f63c73e17dbe2              815 main/binary-amd64/Packages.gz
+ 1483ae8afbbd5140ea3cb14da3f4974a94e26c57             1756 main/binary-arm64/Packages
+ 3c9d404d8efaa17e7151dd7cc4ee49e6e8f5f92f              814 main/binary-arm64/Packages.gz
+SHA256:
+ 9056e07e463604b530b003fe5984e217d31e89381ab82921118a933fca18746b             1756 main/binary-amd64/Packages
+ a8644cca3992f6e7cfe04cba944686666952dae076c8f10a06b9789ea519f40f              815 main/binary-amd64/Packages.gz
+ 18ecee6ca54f97da1842d4fe48e14d690f8f951ddf9ec9c36df615aeec533264             1756 main/binary-arm64/Packages
+ a5751d91997f04cb15a4dc5fd53b924faee8556f5d381f5662309f0ae271d911              814 main/binary-arm64/Packages.gz
+SHA512:
+ acdfb6882ce0802209c9d97e8b8985a8eced1f60415a1a60d19326b1eee5880ff5edafb7ce610cf85649e4a34b63c61beb2e84a8db37e0356d42db61f2fe5b4a             1756 main/binary-amd64/Packages
+ 899c885147804a42a4333978945e49db0db1bfdd8795721d709bbec03388ccd221f8b25a67da7c6d82651b45b3c5fd26093bbfe58286eb39156d25d70778ccb4              815 main/binary-amd64/Packages.gz
+ 1d8f56f888c28ef9ac1ac1cd8b549dfc73296d3b3fed504a4218f25107efd3f37d6a4e315d98b9b121c9e80646fef8cf9df283873d67f4ac1bfbd05084d396ba             1756 main/binary-arm64/Packages
+ b38e7ecca35c80d49344c9ff3bf9b64818d1fd67780666d800f7c9f3b43f68408d42971157e7e59be9d66f347d66d73d115fe3b31fbeaefbb967dd4a39edc600              814 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRHVi2r/Pw/F8eFZ845X6fCsRch0QUCay8G4QAKCRA5X6fCsRch
+0alZAP4mIsk751MBP2u2Xvhelx0lDLisILsF843q0puE+R/l1gEAubhClUXImcR9
+UUpwPVfFDQQ2dJNkpGlCYqBZochQxgA=
+=bbtW
+-----END PGP SIGNATURE-----

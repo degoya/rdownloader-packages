@@ -1,0 +1,42 @@
+Package: rdownloader
+Architecture: amd64
+Version: 1.67.0
+Priority: optional
+Section: net
+Maintainer: DEGOYA.digital
+Installed-Size: 175105
+Depends: libc6 (>= 2.39), libgcc-s1
+Recommends: ffmpeg, yt-dlp, 7zip
+Filename: pool/main/r/rdownloader/rdownloader_1.67.0_amd64.deb
+Size: 76126216
+MD5sum: d01a4e2236a634c770272a0e497abb93
+SHA1: c2bf3eafc2821e05bbf74645dce7def70b53f3cb
+SHA256: 2e9ced214d444b41f5734d76b66d696ecf4920e633783e65539880f6d5608f03
+SHA512: 70fc6e119d53af83ea7956cf0ef1cd201bb3cbe6fd23da4230a08523228044f62f9d23c19b33ed13d75bcba0a51025422dc9a06a0dfc441e746cb2eaf36ecc2d
+Homepage: https://rdownloader.net
+Description: Local-first download manager with a web interface
+ Links, NZB files, torrents and media pages in one queue, run as a user service with a web
+ interface on 127.0.0.1:8710; a desktop capture agent takes Click'n'Load, the clipboard and
+ .nzb files.
+
+Package: rdownloader
+Architecture: amd64
+Version: 1.68.0
+Priority: optional
+Section: net
+Maintainer: DEGOYA.digital
+Installed-Size: 175221
+Depends: libc6 (>= 2.39), libgcc-s1
+Recommends: ffmpeg, yt-dlp, 7zip
+Filename: pool/main/r/rdownloader/rdownloader_1.68.0_amd64.deb
+Size: 76190866
+MD5sum: 558b9bc15265fb4c2ddd7848bb558ca2
+SHA1: 9e229cec8ea67ae7ed11fb6288a8020ecf5b69d8
+SHA256: 3812a91e414e32a47d30a0c4ff70eb3f7c913c7c4dc9d5fbb3c7fb714c51e024
+SHA512: 406d21a22e2629456b6bbea7deaffc64fb9bcafc7ffb8ab3d40fef481a092c5b4d5c3423c2239782e1d5ddaa1b9b343ae7a0815e72be1997194a5e92a963c26f
+Homepage: https://rdownloader.net
+Description: Local-first download manager with a web interface
+ Links, NZB files, torrents and media pages in one queue, run as a user service with a web
+ interface on 127.0.0.1:8710; a desktop capture agent takes Click'n'Load, the clipboard and
+ .nzb files.
+
